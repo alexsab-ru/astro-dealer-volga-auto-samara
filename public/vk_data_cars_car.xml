@@ -64,6 +64,8 @@
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007089/3/full.webp?v=422d13a66831</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007089/4/full.webp?v=2e1e18a44cd8</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007089/5/full.webp?v=226e58587064</image>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007089/6/full.webp?v=919b257fa86c</image>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007089/7/full.webp?v=d1a58dd4ad73</image>
       </images>
     </car>
     <car>
@@ -93,35 +95,6 @@
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007271/7/full.webp?v=057e3e2a20d5</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007271/8/full.webp?v=49e72397377b</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007271/9/full.webp?v=2c862d192410</image>
-      </images>
-    </car>
-    <car>
-      <unique_id>ECPVDUA22T3007500</unique_id>
-      <url>https://volga-auto-samara.ru/cars/volga-k50-22882345-22882347-gray-2026/</url>
-      <mark_id>Volga</mark_id>
-      <folder_id>K50</folder_id>
-      <year>2026</year>
-      <vin>ECPVDUA22T3007500</vin>
-      <price>4719000</price>
-      <sale_price>3800000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>919000</max_benefit>
-      <color>серый</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Volga K50, 22882347, 22882345, 2026 г., серый</description>
-      <images>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007500/0/full.webp?v=14b78c9c09a3</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007500/1/full.webp?v=3111701cf346</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007500/2/full.webp?v=5fb568e892e9</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007500/3/full.webp?v=b28cee139383</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007500/4/full.webp?v=242eb760416a</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007500/5/full.webp?v=64c614dccd9a</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007500/6/full.webp?v=d754cad10dd7</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007500/7/full.webp?v=00a8807114aa</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007500/8/full.webp?v=dbc08d454a00</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007500/9/full.webp?v=c5e83f3f71e2</image>
       </images>
     </car>
     <car>
@@ -230,9 +203,10 @@
       <images>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4002091/0/full.webp?v=78de9fbb1dec</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4002091/1/full.webp?v=0788a3303951</image>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4002091/2/full.webp?v=9eba52a616ab</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4002091/3/full.webp?v=47930249c4ec</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4002091/4/full.webp?v=42798c70955c</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4002091/5/full.webp?v=fd69ce445ccd</image>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4002091/5/full.webp?v=2e4786a8dbe7</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4002091/6/full.webp?v=ae47f95c8137</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4002091/7/full.webp?v=eff170b1b7d4</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4002091/8/full.webp?v=29a78b4379f1</image>
@@ -311,6 +285,8 @@
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4003920/3/full.webp?v=481619d4431e</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4003920/4/full.webp?v=ff1e66a63ea9</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4003920/5/full.webp?v=78844f8b0e72</image>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4003920/6/full.webp?v=1e6a071087de</image>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4003920/7/full.webp?v=a87eb7d3c0a1</image>
       </images>
     </car>
     <car>
@@ -393,45 +369,6 @@
       </images>
     </car>
     <car>
-      <unique_id>ECPVDUA22T4004420</unique_id>
-      <url>https://volga-auto-samara.ru/cars/volga-k50-20t-4wd-at-238-hp-premium-silver-2026/</url>
-      <mark_id>Volga</mark_id>
-      <folder_id>K50</folder_id>
-      <year>2026</year>
-      <vin>ECPVDUA22T4004420</vin>
-      <price>4649000</price>
-      <sale_price>3600000</sale_price>
-      <currency>RUR</currency>
-      <owners_number>Не было владельцев</owners_number>
-      <max_benefit>1049000</max_benefit>
-      <color>серебряный</color>
-      <availability>В наличии</availability>
-      <body_type>Внедорожник</body_type>
-      <description>Автомобиль Volga K50, Премиум, 2.0T 4WD AT (238 л.с.), 2026 г., серебряный</description>
-      <images>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/0/full.webp?v=a280490ebb30</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/1/full.webp?v=f01ea5b65737</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/2/full.webp?v=f057f871dae0</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/3/full.webp?v=5afffc4b06a9</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/4/full.webp?v=2791b1d5a51a</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/5/full.webp?v=b29f3eee46fd</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/6/full.webp?v=3e18084539b6</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/7/full.webp?v=7d2777dec9e6</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/8/full.webp?v=9694f9f93a0a</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/9/full.webp?v=604ba5fa6f98</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/10/full.webp?v=8ebc10307029</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/11/full.webp?v=b7aa05ccfa93</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/12/full.webp?v=18a3985c5cd0</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/13/full.webp?v=3aeba27c2aeb</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/14/full.webp?v=1336a85fb282</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/15/full.webp?v=5e009d24d633</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/16/full.webp?v=7d01194b95ac</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/17/full.webp?v=746b56f2f292</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/18/full.webp?v=a2499f9526f4</image>
-        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004420/19/full.webp?v=de3e4b8d18fd</image>
-      </images>
-    </car>
-    <car>
       <unique_id>ECPVDUA22T4004998</unique_id>
       <url>https://volga-auto-samara.ru/cars/volga-k50-20t-4wd-at-238-hp-exclusive-green-2026/</url>
       <mark_id>Volga</mark_id>
@@ -454,6 +391,8 @@
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004998/3/full.webp?v=631140e2d1d7</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004998/4/full.webp?v=8fbbecb7606a</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004998/5/full.webp?v=c7480ed96aa2</image>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004998/6/full.webp?v=fa0e689b8381</image>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4004998/7/full.webp?v=115e290a36fa</image>
       </images>
     </car>
     <car>
@@ -479,6 +418,8 @@
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4005011/3/full.webp?v=7254751cf9b5</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4005011/4/full.webp?v=d66d789ac160</image>
         <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4005011/5/full.webp?v=b424581f3050</image>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4005011/6/full.webp?v=e14ae1093a16</image>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4005011/7/full.webp?v=a2c17cc5f3f7</image>
       </images>
     </car>
     <car>
