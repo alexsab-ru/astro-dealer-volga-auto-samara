@@ -26,6 +26,30 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>ECPVCUA22T3008983</id>
+    <link>https://volga-auto-samara.ru/cars/volga-k40-20t-4wd-at-200-hp-premium-white-2026/</link>
+    <brand>Volga</brand>
+    <model>K40</model>
+    <year>2026</year>
+    <title>Volga K40 Премиум 2026</title>
+    <image_link>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVCUA22T3008406/0/full.webp?v=9b42d92ba9b6</image_link>
+    <price>3959000 RUB</price>
+    <sale_price>3400000 RUB</sale_price>
+    <min_price>3400000 RUB</min_price>
+    <max_price>3959000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K40, Премиум, 2.0T 4WD AT (200 л.с.), 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVCUA22T3008983</vin>
+    <availability>на заказ</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>ECPVDUA22T3007089</id>
     <link>https://volga-auto-samara.ru/cars/volga-k50-22882345-22882347-silver-2026/</link>
     <brand>Volga</brand>
