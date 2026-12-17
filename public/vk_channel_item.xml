@@ -56,7 +56,7 @@
     <model>K50</model>
     <year>2026</year>
     <title>Volga K50 22882347 2026</title>
-    <image_link>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007271/0/full.webp?v=c2f11305813e</image_link>
+    <image_link>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3007271/0/full.webp?v=419c437e82b7</image_link>
     <price>4719000 RUB</price>
     <sale_price>3800000 RUB</sale_price>
     <min_price>3800000 RUB</min_price>
@@ -122,13 +122,37 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>ECPVDUA22T3010971</id>
+    <link>https://volga-auto-samara.ru/cars/volga-k50-22882345-22882347-white-2026/</link>
+    <brand>Volga</brand>
+    <model>K50</model>
+    <year>2026</year>
+    <title>Volga K50 22882347 2026</title>
+    <image_link>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T3010971/0/full.webp?v=0c5221ba38f1</image_link>
+    <price>4719000 RUB</price>
+    <sale_price>3800000 RUB</sale_price>
+    <min_price>3800000 RUB</min_price>
+    <max_price>4719000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K50, 22882347, 22882345, 2026 г.</description>
+    <exterior_color>Белый</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVDUA22T3010971</vin>
+    <availability>на заказ</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>ECPVDUA22T4002091</id>
     <link>https://volga-auto-samara.ru/cars/volga-k50-20t-4wd-at-238-hp-premium-silver-2026/</link>
     <brand>Volga</brand>
     <model>K50</model>
     <year>2026</year>
     <title>Volga K50 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4002091/0/full.webp?v=78de9fbb1dec</image_link>
+    <image_link>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4002091/0/full.webp?v=edb68d229b7a</image_link>
     <price>4649000 RUB</price>
     <sale_price>3600000 RUB</sale_price>
     <min_price>3600000 RUB</min_price>
@@ -344,7 +368,7 @@
     <model>K50</model>
     <year>2026</year>
     <title>Volga K50 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4005692/0/full.webp?v=a66a325223e3</image_link>
+    <image_link>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4005692/0/full.webp?v=c9dce4e2805b</image_link>
     <price>4649000 RUB</price>
     <sale_price>3600000 RUB</sale_price>
     <min_price>3600000 RUB</min_price>
@@ -368,7 +392,7 @@
     <model>K50</model>
     <year>2026</year>
     <title>Volga K50 Премиум 2026</title>
-    <image_link>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4005997/0/full.webp?v=f5c01b4ec2fd</image_link>
+    <image_link>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVDUA22T4005997/0/full.webp?v=da854635bc07</image_link>
     <price>4649000 RUB</price>
     <sale_price>3600000 RUB</sale_price>
     <min_price>3600000 RUB</min_price>
