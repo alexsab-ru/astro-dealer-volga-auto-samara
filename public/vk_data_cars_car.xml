@@ -82,6 +82,90 @@
       </images>
     </car>
     <car>
+      <unique_id>ECPVCUA22T3009287</unique_id>
+      <url>https://volga-auto-samara.ru/cars/volga-k40-20t-4wd-at-200-hp-comfort-black-2026/</url>
+      <mark_id>Volga</mark_id>
+      <folder_id>K40</folder_id>
+      <year>2026</year>
+      <vin>ECPVCUA22T3009287</vin>
+      <price>3659000</price>
+      <sale_price>3089000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>570000</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Volga K40, Комфорт, 2.0T 4WD AT (200 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVCUA22T3009287/0/full.webp?v=e4e9b6dc7707</image>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVCUA22T3009287/1/full.webp?v=532fce5d4588</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>ECPVCUA22T3010694</unique_id>
+      <url>https://volga-auto-samara.ru/cars/volga-k40-20t-4wd-at-200-hp-comfort-black-2026/</url>
+      <mark_id>Volga</mark_id>
+      <folder_id>K40</folder_id>
+      <year>2026</year>
+      <vin>ECPVCUA22T3010694</vin>
+      <price>3659000</price>
+      <sale_price>3089000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>570000</max_benefit>
+      <color>черный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Volga K40, Комфорт, 2.0T 4WD AT (200 л.с.), 2026 г., черный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVCUA22T3010694/0/full.webp?v=83a322676668</image>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVCUA22T3010694/1/full.webp?v=967c4c984711</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>ECPVCUF32T1010480</unique_id>
+      <url>https://volga-auto-samara.ru/cars/volga-k40-15t-dct-147-hp-standart-silver-2026/</url>
+      <mark_id>Volga</mark_id>
+      <folder_id>K40</folder_id>
+      <year>2026</year>
+      <vin>ECPVCUF32T1010480</vin>
+      <price>2909000</price>
+      <sale_price>2215000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>694000</max_benefit>
+      <color>серебряный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Volga K40, Стандарт, 1.5T DCT (147 л.с.), 2026 г., серебряный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVCUF32T1010480/0/full.webp?v=116f363e14a1</image>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVCUF32T1010480/1/full.webp?v=44569c96d320</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>ECPVCUF32T1010562</unique_id>
+      <url>https://volga-auto-samara.ru/cars/volga-k40-15t-dct-147-hp-comfort-silver-2026/</url>
+      <mark_id>Volga</mark_id>
+      <folder_id>K40</folder_id>
+      <year>2026</year>
+      <vin>ECPVCUF32T1010562</vin>
+      <price>3209000</price>
+      <sale_price>2689000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>520000</max_benefit>
+      <color>серебряный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Volga K40, Комфорт, 1.5T DCT (147 л.с.), 2026 г., серебряный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVCUF32T1010562/0/full.webp?v=bd5dd3b75912</image>
+        <image>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVCUF32T1010562/1/full.webp?v=0a4a40a46c4b</image>
+      </images>
+    </car>
+    <car>
       <unique_id>ECPVDUA22T3008757</unique_id>
       <url>https://volga-auto-samara.ru/cars/volga-k50-20t-4wd-at-238-hp-comfort-black-2026/</url>
       <mark_id>Volga</mark_id>

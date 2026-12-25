@@ -50,6 +50,102 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>ECPVCUA22T3009287</id>
+    <link>https://volga-auto-samara.ru/cars/volga-k40-20t-4wd-at-200-hp-comfort-black-2026/</link>
+    <brand>Volga</brand>
+    <model>K40</model>
+    <year>2026</year>
+    <title>Volga K40 Комфорт 2026</title>
+    <image_link>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVCUA22T3009287/0/full.webp?v=e4e9b6dc7707</image_link>
+    <price>3659000 RUB</price>
+    <sale_price>3089000 RUB</sale_price>
+    <min_price>3089000 RUB</min_price>
+    <max_price>3659000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K40, Комфорт, 2.0T 4WD AT (200 л.с.), 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVCUA22T3009287</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ECPVCUA22T3010694</id>
+    <link>https://volga-auto-samara.ru/cars/volga-k40-20t-4wd-at-200-hp-comfort-black-2026/</link>
+    <brand>Volga</brand>
+    <model>K40</model>
+    <year>2026</year>
+    <title>Volga K40 Комфорт 2026</title>
+    <image_link>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVCUA22T3010694/0/full.webp?v=83a322676668</image_link>
+    <price>3659000 RUB</price>
+    <sale_price>3089000 RUB</sale_price>
+    <min_price>3089000 RUB</min_price>
+    <max_price>3659000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K40, Комфорт, 2.0T 4WD AT (200 л.с.), 2026 г.</description>
+    <exterior_color>Черный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVCUA22T3010694</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ECPVCUF32T1010480</id>
+    <link>https://volga-auto-samara.ru/cars/volga-k40-15t-dct-147-hp-standart-silver-2026/</link>
+    <brand>Volga</brand>
+    <model>K40</model>
+    <year>2026</year>
+    <title>Volga K40 Стандарт 2026</title>
+    <image_link>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVCUF32T1010480/0/full.webp?v=116f363e14a1</image_link>
+    <price>2909000 RUB</price>
+    <sale_price>2215000 RUB</sale_price>
+    <min_price>2215000 RUB</min_price>
+    <max_price>2909000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K40, Стандарт, 1.5T DCT (147 л.с.), 2026 г.</description>
+    <exterior_color>Серебряный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVCUF32T1010480</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
+    <id>ECPVCUF32T1010562</id>
+    <link>https://volga-auto-samara.ru/cars/volga-k40-15t-dct-147-hp-comfort-silver-2026/</link>
+    <brand>Volga</brand>
+    <model>K40</model>
+    <year>2026</year>
+    <title>Volga K40 Комфорт 2026</title>
+    <image_link>https://img.upspace.ru/cars/volga-auto-samara.ru/new/ECPVCUF32T1010562/0/full.webp?v=bd5dd3b75912</image_link>
+    <price>3209000 RUB</price>
+    <sale_price>2689000 RUB</sale_price>
+    <min_price>2689000 RUB</min_price>
+    <max_price>3209000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Volga K40, Комфорт, 1.5T DCT (147 л.с.), 2026 г.</description>
+    <exterior_color>Серебряный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>ECPVCUF32T1010562</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>ECPVDUA22T3008757</id>
     <link>https://volga-auto-samara.ru/cars/volga-k50-20t-4wd-at-238-hp-comfort-black-2026/</link>
     <brand>Volga</brand>
